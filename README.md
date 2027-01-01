@@ -44,7 +44,7 @@ A C++11 (or later) compiler — no external dependencies.
 ## Build & Run
 
 ```bash
-g++ -std=c++11 -o dslib DSLibrary_Vishakha_Hiwrale.cpp
+g++ DSLibrary.cpp -o dslib
 ./dslib
 ```
 
